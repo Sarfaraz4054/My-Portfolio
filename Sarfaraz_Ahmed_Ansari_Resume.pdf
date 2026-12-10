@@ -1,136 +1,686 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 8 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R ]
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (mailto:sarfarazofficial21@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 247.839 768.4498 362.0613 778.8898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072sarfarazofficial21\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 247.839 768.4498 362.0613 778.8898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/Sarfaraz4054)
->> /Border [ 0 0 0 ] /Rect [ 405.9093 768.4498 503.1057 778.8898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Sarfaraz4054)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 405.9093 768.4498 503.1057 778.8898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://sarfarazansari.netlify.app/)
->> /Border [ 0 0 0 ] /Rect [ 145.6444 757.0498 242.8321 767.4898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057sarfarazansari\056netlify\056app\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 159.18595 757.0498 256.37365 767.4898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/sarfaraz-ahmed-ansari-ab9665244/)
->> /Border [ 0 0 0 ] /Rect [ 292.4917 757.0498 486.3799 767.4898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057sarfaraz\055ahmed\055ansari4054\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 306.0333 757.0498 472.8384 767.4898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Sarfaraz4054\057task\055management\055system)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 76.8112 553.3098 269.6164 563.3898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/Sarfaraz4054/task-management-system)
->> /Border [ 0 0 0 ] /Rect [ 76.8112 553.3098 269.6164 563.3898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Sarfaraz4054\057FinTrack)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 76.8112 402.8098 205.6588 412.8898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/Sarfaraz4054/FinTrack)
->> /Border [ 0 0 0 ] /Rect [ 76.8112 402.8098 205.6588 412.8898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Sarfaraz4054\05702\137Jarvis\137AI\137Desktop\137Assistant)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 76.8112 313.5098 295.774 323.5898 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/Sarfaraz4054/02_Jarvis_AI_Desktop_Assistant)
->> /Border [ 0 0 0 ] /Rect [ 76.8112 313.5098 295.774 323.5898 ] /Subtype /Link /Type /Annot
+/Length 12433
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 46 780.8898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL 122.8748 0 Td (SARFARAZ AHMED ANSARI) Tj T* -122.8748 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 767.4898 cm
+q
+BT 1 0 0 1 0 2.7 Tm 46.1699 0 Td 11.4 TL /F1 8.7 Tf .066667 .066667 .066667 rg (Hyderabad, India  ) Tj (|) Tj (  +91 6303082395  ) Tj (|) Tj (  ) Tj .101961 .309804 .627451 rg (sarfarazofficial21@gmail.com) Tj .066667 .066667 .066667 rg (  ) Tj (|) Tj (  GitHub: ) Tj .101961 .309804 .627451 rg (github.com/Sarfaraz4054) Tj T* -46.1699 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 756.0898 cm
+q
+BT 1 0 0 1 0 2.7 Tm 76.43720 0 Td 11.4 TL /F1 8.7 Tf .066667 .066667 .066667 rg (Portfolio: ) Tj .101961 .309804 .627451 rg (sarfarazansari.netlify.app) Tj .066667 .066667 .066667 rg (  ) Tj (|) Tj (  LinkedIn: ) Tj .101961 .309804 .627451 rg (linkedin.com/in/sarfaraz-ahmed-ansari4054) Tj T* -76.43720 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 734.0898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.6 Tm /F2 10.4 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 732.2898 cm
+q
+.8 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 694.4898 cm
+q
+BT 1 0 0 1 0 25.8 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Computer Science Graduate \(B.Tech in AI & ML\) and Full-Stack Software Developer skilled in ) Tj /F2 9 Tf (Python, FastAPI, React,) Tj T* (JavaScript, and SQL) Tj /F1 9 Tf (. Experienced in designing, testing, and deploying secure, end-to-end web applications and AI-driven) Tj T* (automation tools. Seeking a Software Engineer or Full-Stack Developer role to build scalable, user-centric software solutions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 672.4898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.6 Tm /F2 10.4 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 670.6898 cm
+q
+.8 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 656.0898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Programming Languages:) Tj /F1 9 Tf ( Python, JavaScript \(ES6+\), Java, C, SQL, HTML5, CSS3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 642.8898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Frontend Development:) Tj /F1 9 Tf ( React.js, Vite, React Router, Axios, Responsive Web Design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 629.6898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Backend & Databases:) Tj /F1 9 Tf ( FastAPI, RESTful APIs, SQLAlchemy ORM, Pydantic, PostgreSQL, SQLite, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 616.4898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Security & Testing:) Tj /F1 9 Tf ( JWT Authentication, Argon2id Password Hashing, CSRF Protection, CORS, Pytest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 603.2898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Cloud & Developer Tools:) Tj /F1 9 Tf ( Git, GitHub, Vercel, Render, Neon, Google Cloud Platform \(GCP\), VS Code, Linux) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 581.2898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.6 Tm /F2 10.4 Tf 13 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 579.4898 cm
+q
+.8 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 563.8898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (TaskFlow \227 Full-Stack Task Management Web Application) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (React, Vite, FastAPI, SQLAlchemy, PostgreSQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 552.8898 cm
+q
+BT 1 0 0 1 0 2.1 Tm 10.5 TL /F1 8.4 Tf .066667 .066667 .066667 rg (GitHub: ) Tj .101961 .309804 .627451 rg (github.com/Sarfaraz4054/task-management-system) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 528.1898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Engineered and deployed an 11-endpoint REST API using ) Tj /F2 9 Tf (FastAPI) Tj /F1 9 Tf ( and ) Tj /F2 9 Tf (SQLAlchemy) Tj /F1 9 Tf ( with automatic OpenAPI) Tj T* (documentation, server-side search, filtering, sorting, and pagination.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 503.3898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Implemented application security featuring ) Tj /F2 9 Tf (Argon2id password hashing) Tj /F1 9 Tf (, ) Tj /F2 9 Tf (JWTs in HttpOnly cookies) Tj /F1 9 Tf (, double-submit) Tj T* /F2 9 Tf (CSRF protection) Tj /F1 9 Tf (, and strict CORS policies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 478.5898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Enforced strict per-user data isolation across relational database schemas \(foreign keys, check constraints, composite) Tj T* (indexes\) and verified reliability with ) Tj /F2 9 Tf (20 automated Pytest integration tests) Tj /F1 9 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 453.7898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Built a responsive, accessible ) Tj /F2 9 Tf (React) Tj /F1 9 Tf ( frontend with dark mode, custom hooks, and a real-time analytics dashboard) Tj T* (calculated from database aggregates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 428.9898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Configured continuous deployment \(CI/CD\) pipelines across ) Tj /F2 9 Tf (Neon) Tj /F1 9 Tf ( \(PostgreSQL\), ) Tj /F2 9 Tf (Render) Tj /F1 9 Tf ( \(Backend\), and ) Tj /F2 9 Tf (Vercel) Tj /F1 9 Tf  T* (\(Frontend\) via GitHub.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 413.3898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (FinTrack \227 Full-Stack Personal Finance Tracker) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (React, Vite, FastAPI, SQLAlchemy, Recharts, SQLite) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 402.3898 cm
+q
+BT 1 0 0 1 0 2.1 Tm 10.5 TL /F1 8.4 Tf .066667 .066667 .066667 rg (GitHub: ) Tj .101961 .309804 .627451 rg (github.com/Sarfaraz4054/FinTrack) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 377.6898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Built a full-stack finance tracker where users record income and expenses by category, set budgets, and track savings) Tj T* (goals, using ) Tj /F2 9 Tf (React) Tj /F1 9 Tf ( and ) Tj /F2 9 Tf (FastAPI) Tj /F1 9 Tf (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 352.8898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 14.2 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Secured the app with ) Tj /F2 9 Tf (Argon2id password hashing) Tj /F1 9 Tf (, ) Tj /F2 9 Tf (JWTs in HttpOnly cookies) Tj /F1 9 Tf (, and ) Tj /F2 9 Tf (CSRF protection) Tj /F1 9 Tf (, with per-user) Tj T* (data isolation using ) Tj /F2 9 Tf (SQLAlchemy) Tj /F1 9 Tf ( and ) Tj /F2 9 Tf (Pydantic) Tj /F1 9 Tf ( validation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 339.6898 cm
+q
+BT 1 0 0 1 2 2.6 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+BT 1 0 0 1 12 2.6 Tm 11.6 TL /F1 9 Tf .066667 .066667 .066667 rg (Created a dashboard and reports with interactive ) Tj /F2 9 Tf (Recharts) Tj /F1 9 Tf ( visualizations of spending, budgets, and goal progress.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 324.0898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.6 TL /F2 9 Tf .066667 .066667 .066667 rg (Jarvis AI Desktop Assistant) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, SpeechRecognition, pyttsx3, SMTP, Wikipedia API) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 313.0898 cm
+q
+BT 1 0 0 1 0 2.1 Tm 10.5 TL /F1 8.4 Tf .066667 .066667 .066667 rg (GitHub: ) Tj .101961 .309804 .627451 rg (github.com/Sarfaraz4054/02_Jarvis_AI_Desktop_Assistant) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 288.3898 cm
+q
+BT 1 0 0 1 2 14.2 Tm /F1 10 Tf 12 TL .066667 .066667 .066667 rg (\177) Tj ET
+.066667 .066667 .066667 rg
+BT 1 0 0 1 12 14.2 Tm /F1 9 Tf 11.6 TL (Created a voice-activated desktop automation assistant capable of sending emails, scheduling meetings, and executing) Tj T* (web commands, secured with voice password verification.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 266.3898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.6 Tm /F2 10.4 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 264.5898 cm
+q
+.8 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 250.1898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf .066667 .066667 .066667 rg (B.Tech in Computer Science \(Specialization in AI & ML\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 353.2756 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 59.451 0 Td (July 2021 \226 Aug 2025) Tj T* -59.451 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 238.7898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (Sreyas Institute of Engineering and Technology, JNTUH) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 236.2898 cm
+Q
+q
+1 0 0 1 46 224.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL (Intermediate \(MPC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 353.2756 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 52.944 0 Td (June 2019 \226 June 2021) Tj T* -52.944 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 213.4898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (Narayana Junior College, State Board) Tj T* ET
+Q
+Q
+q
+1 0 0 1 353.2756 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 77.973 0 Td (Percentage: 89%) Tj T* -77.973 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 210.9898 cm
+Q
+q
+1 0 0 1 46 199.5898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL (High School \(10th Grade\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 353.2756 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 59.946 0 Td (May 2018 \226 May 2019) Tj T* -59.946 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 188.1898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (Sai Ram Convent High School, State Board) Tj T* ET
+Q
+Q
+q
+1 0 0 1 353.2756 0 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 112.488 0 Td (GPA: 9.3) Tj T* -112.488 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 166.1898 cm
+q
+BT 1 0 0 1 0 2.6 Tm 13 TL /F2 10.4 Tf .066667 .066667 .066667 rg (CERTIFICATIONS & WORKSHOPS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 164.3898 cm
+q
+.8 w
+1 J
+.066667 .066667 .066667 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 148.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (\177) Tj T* ET
+Q
+Q
+q
+1 0 0 1 12 1.6 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf .066667 .066667 .066667 rg (Python Bootcamp: From Zero to Hero in Python) Tj /F1 9 Tf ( \227 Udemy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 393.2756 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 69.473 0 Td (July 2024) Tj T* -69.473 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 135.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (\177) Tj T* ET
+Q
+Q
+q
+1 0 0 1 12 1.6 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf .066667 .066667 .066667 rg (MySQL Using MySQL Workbench) Tj /F1 9 Tf ( \227 Simplilearn Skillup) Tj T* ET
+Q
+Q
+q
+1 0 0 1 393.2756 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 70.976 0 Td (Sep 2024) Tj T* -70.976 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 122.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (\177) Tj T* ET
+Q
+Q
+q
+1 0 0 1 12 1.6 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf .066667 .066667 .066667 rg (Complete Java & C Programming) Tj /F1 9 Tf ( \227 Udemy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 393.2756 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 59.96 0 Td (2022 \226 2024) Tj T* -59.96 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 109.3898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (\177) Tj T* ET
+Q
+Q
+q
+1 0 0 1 12 1.6 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf .066667 .066667 .066667 rg (Artificial Intelligence & Machine Learning Workshops) Tj /F1 9 Tf ( \227 IEEE & Pantech eLearning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 393.2756 1.6 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 0 2.4 Tm /F2 9 Tf 11.4 TL 59.96 0 Td (2023 \226 2024) Tj T* -59.96 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+ 
+
+endstream
 endobj
 12 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/F1 13 0 R
+/F2 14 0 R
+/F3 15 0 R
 >>
 endobj
 13 0 obj
 <<
-/PageMode /UseNone /Pages 15 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 14 0 obj
 <<
-/Author (Sarfaraz Ahmed Ansari) /CreationDate (D:20261205162403+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261205162403+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Software Engineer / Full-Stack Developer Resume) /Title (Sarfaraz Ahmed Ansari - Resume) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 15 0 obj
 <<
-/Count 1 /Kids [ 12 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3622
+/Author (Sarfaraz Ahmed Ansari)
+/CreationDate (D\07220261205162403\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261205162403\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (Software Engineer \057 Full\055Stack Developer Resume)
+/Title (Sarfaraz Ahmed Ansari \055 Resume)
+/Trapped (\057False)
 >>
-stream
-Gb!l!>BAN>&q801R$Y-Jc@UWn&1C>0?l\5"Kcm\#ZfS4:+:U#?8Y`&CCpUN6rcF2RLl5h+FqRkn>SRfkmI%0i^RgQ_g@2#@s4r3e%l<eE==:[GAdb>WZjrLpOjWO?s5)sbc]1G?rO1;GgO0n>%9hM<Im(+7))'m_CjNVl9GPA(#17:Xgb<__h(Z3bYLA:#R7A1@@!Xr&%fRT'POm06)-jrfj0rRm-^jq&['i'6Y!0\Zp<Kb2egYgO[Ci4+E!%+Rdk0>"VU5!05SUbim>F+V2U[],akC5ZSPu^``hCF%+_keP^U"G;I^O<-R;K:d2b^iqf;q.n]rg%T:,K:opY-^_=[oUDe^X_a`X<^6^VjTt>u#f8s3EHngt,dCA:nZ@\$t-_St)VJpCAphjN/mBj!*r^Hj?3c[o;R?94nL[hR0_6XkGA2SDCTahk^"'Lm*P^\TicYKaMN"hmaH-`93&d7\f23$9[A-2=niH,F8"&<urh;o'fqiN>>e'b\Le%C!jJ.=^@f/;=1eu%dMX3<-8">B/;BFFLO.X)n]<6>[oP&4<?N.q!qm57\%ffkC`#KMsVKjhp@>,qL*AlXf(o2AGYgjW!3L&gGUnkTE,QeEV=%Rm*<;ig4b5grr<b6!/g^d9SOaIdY,TXEB+D47R"iA9528a<TA]iA+#6DO:9.i(NOtJop3tO,KHeP\"&,_f>J8ZjHdfE*3gIFM[1YmfA-+gLVo@6:n;>?NQF4aM6KR3WD!M[EKa'6Fd$F2aMo[BToL)`-u#](S53en%(RJiNK!:5%CK-BK#]-DL-/^!8]##4^>MhK7D;mA,E^2EA(DnVoNI)b_$@M^Ert"f\P!Sg6E*E_`[rk+2_6Mh6dnF+WWu+Kn>/So`ia;V\rh=R/pYN'C_9bAZ;F+CHj8WQ4QX:IUe?+spL-:cA9#e(@1mXJaC71Zr)E&TX+Qbh1FaMl5.kO'iQ9&`LtM]DI!4Z%YMId2mfVsgJ7rdEgNXRgP?9AG)?a`X1E%lE\n(C1%\Q@DaURqDp`miUp$-DfA!7=jLr:W#R@TsmiR)Yh=p9&-8tpgD(rrle'1?[IW;n'I-\ZRdm8)C\^[m-?N^]fH4hF8iG?d]:;+?'e^c;,k*cRo[VcFGJY*f(=P'd8M5XBiB7l169+:jiL',j?cCm"Ps*i.6a^irj2=HgqmGn[:Ad4jN3HkS8<`_76Ur_q7;YD^JAT4#6Q5N@%#?k.o.Sub5`=Vc\aj?!5p,D.gU1#00o.:AHd.7/Z6A4!-*'sU8(W*H;52KYh:"9=rG2sWQ<S2r&V#.[pZd)THfZCrpLA[!q[bqKduM$L,]R8YJ`+H'Of,Mk`tiHN+7Jr`5L+VJBC:4*E0,S%WA4q8t(C;2i@-p01)n;$Y=:;h$WYNFE&aR,n#iN+s$FaJ9hi4`UGlWWFD7Z/.Lf>kV8-!,iKX!T*.+QkS7+G^Ut7=`3$#OWN&miltFq(GmNcGN<>V&R1NH=F!']/@u5=7Wf-mY9nJ*g6</K`,0XRV;r%Am04,',K*?@.Z>TO:2=oIn#/KW!D&aAHiK?-c)))l`&uRXib2NB!s'A\q6%E6/""9o`4S+s+pj`!+:>rkR']\1ZT$Gb:U@7$_216k6;""SSpgQU``Me\VsWm9SrDa'5i[7c_DZ1Tc7B-P'aur(ld?OP:X3S#u!cU$0=k&mNMu^Wc>F'$%:-I[<<GnOfo=O[b5n77T_C7//V+0pjdA,`"<`@A!J@#*=F]J#=92haI5nf,e=E_20">[k"P3&o0`p2[3a:I^rq,3R7F*OW(^!6_pLpdM/At"(Q"dpL%:t0e96.dXnuk82$tL6@F:4\"hCjk'V9QbAI&OtSlq,cZ&k-e/:48.l@<CM\3G3EQ&tTF.L+[d>dH;L)u(9PZjYA7M(,q]rWH5hO:Z2#DrHdNn!M<L0^odji34/&LXS9X&MM;aFt@O<$P.p9)1;Jb,Rg&[<nP1u]B6<+;V0EEYLZ;fTZB`u4Guk4$Xe'^-7&mZmj^ih[,%[g./:5KVaoc_&h%5KV@jS7<o>_gK/g#$rDpc;#1(e+6^X&k7'>[(`a3@@W;55u=!iINK+0$g&ea=>)BSAVa>`gnebN$p$bf:hhZ/BS8>dYsH.l+pj/OgR^De3pF<_h-?:-%I2q]nk1<!OG>W"FX!f>p.%?Y2h&'Be>*-!*8AJB96PVUch=`;-"D`H!5D7t5eHd^+s(4867`CS[*.GTTq;FM;`61LmCFk[`3)n=Xe\LSRGZDaI3`GHRgMu-Ei>bSF6?(8OaiEGqTpeVR3(2.QaXM)]7S7G)9[k"+nlI6*GMi1`1LS,!OnBLBO>sUbNk)e(9TI`OE7S]51H0QtaP".&\)3OOqaFYu'do'"L2@gJ;K/)qI7i`q8[=2WB<slSIPGk2s@N*b_8C%cXfC)MR%VY\^nte6Jd$"pnhPM_,D1+X65Hp.,#\LR3%J@:+0K1r8Hd7q99r\+)[bm"YO3)'seeK^mjDq)JQpji*a@sLmU;3624AOZ&R4OfpWJ8S1[.@@Jl7<]=K%G=KXP%VmF@\5CA3F'k%8<PgP%UYi1kn`aEW6W7f85=)!2pP6Ui7sklt)UE,h7_ga:C<CbE-AE?*m?>H"TIuq/"J)?hcJi!PAfAe:S"&K?SYFF?_)%[#M8WNkQ"C?ZR69h:Bt:Z5EQ>pF8WSG6Xp_0;OP-J>32A)o5h2;SZ>JGW?<b[ir,?(K*t\[i#Oq)3P<D]2ud&<]aXQj%f\c=M*bSL,-bCP9NP,Cr6&dcu]8i3%tlUb0/:P2W6NoHeaCoMd]a'D*S&^E-1_t31,[Y0BsA@<%?Oe4=)hqmE18a>;]r\ho3gjCBrN#$N%!TaTFonnRqUX<T)_fiDftB*\ZCA^p\AmGd"^&DCP)h9iSh>;'8t4dBtk(h<^,WdhG][d5H+-ck[Lp976#j(Wb.Pjj$%1:qPDa'Y@/tU;"=[L(gmNeGj#,oQ^L!7(4U?ldW<dGR(6/'Y[ZNI65-0I6OV6S8"6YiO_gG)#DQDb]E1!(h8"'0ZpH.jR^L_8#!iHlqXHH6cd(B\t,N<Il-d,*%JX;i;i,@o-8Ch$_RmK6YdT<P_"`0I*q]A&rJ^u&4+J]Wi$?a?,oc<ff_.CnH96b0VM/5T(ME"Q)^s0W`O&L4Q>"-dVZT/<IY(5:\\r6d;C7`%m\_#OI#A^$2.l(S)(>i?(Y%(DL+O"F8f]OK3R$<:??f:s/_a]r,>1eRF2(3*8]U6;+8eq#LU,CY>l:?eU<qrh@j*Dn+p6mc*`uDno=/JBLBqe,4cR4UUD3]9kWMHECN25aK/`$VnY5>Q]p,b9-)Z@q-DX/hPjE+-QiZIk0%/1Uq_\<8#BLloPEZRPr4([Ogm6(hNMG3_Yo,+!oN9'_+u19=g,MK83F`clkK]s5n)MYY.n7$4".Ofglufh?p^-Fk:4`a+?$k3*$_LC7`]4b.$B#Y,3%oKnCuJZRlWZfI-rd/LW%%'h9tKl>.=gJZ<(Q=LIKr%Y-un"fJ*:b#0*[^B96![PqIlc6W/1mlrCPIVX;6t?r&#jmTZ!ZFK%-6g]$@QFq?#`HgdG3`Sp]AWN&iE5H28HdYaQgQ_Iub9?WTVp<Mca]uQnq#Y%N:bQ=%^.u+!b#aeD>!."0cs$6/>~>endstream
 endobj
 xref
 0 17
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000517 00000 n 
-0000000700 00000 n 
-0000000887 00000 n 
-0000001099 00000 n 
-0000001214 00000 n 
-0000001419 00000 n 
-0000001611 00000 n 
-0000001824 00000 n 
-0000002086 00000 n 
-0000002156 00000 n 
-0000002494 00000 n 
-0000002555 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000398 00000 n 
+0000000593 00000 n 
+0000000791 00000 n 
+0000000998 00000 n 
+0000001234 00000 n 
+0000001463 00000 n 
+0000001672 00000 n 
+0000001915 00000 n 
+0000014402 00000 n 
+0000014457 00000 n 
+0000014565 00000 n 
+0000014678 00000 n 
+0000014794 00000 n 
 trailer
 <<
-/ID 
-[<f02c2859a842eb7f877ca5782b2fe3fd><f02c2859a842eb7f877ca5782b2fe3fd>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 14 0 R
-/Root 13 0 R
 /Size 17
+/Root 1 0 R
+/Info 16 0 R
+/ID [ <f02c2859a842eb7f877ca5782b2fe3fd> <f02c2859a842eb7f877ca5782b2fe3fd> ]
 >>
 startxref
-6269
+15178
 %%EOF
